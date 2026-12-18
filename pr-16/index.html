@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Аркуш — канцтовари</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="counter.js" defer></script>
+  <script src="cart.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="frame"><a href="index.html">Аркуш</a></div></header>
+  <main class="frame layout">
+    <section aria-labelledby="catalog">
+      <h1 id="catalog">Канцтовари</h1>
+      <div class="products">
+      <article class="product" data-id="notebook" data-price="89">
+        <img src="img/notebook.jpg" alt="Зошит на спіралі">
+        <div class="product-info">
+          <h3>Зошит на спіралі</h3>
+          <p class="price">89 грн</p>
+          <div class="counter-wrapper">
+            <button type="button" data-action="minus" aria-label="Зменшити кількість: Зошит на спіралі">−</button>
+            <span data-counter aria-live="polite">1</span>
+            <button type="button" data-action="plus" aria-label="Збільшити кількість: Зошит на спіралі">+</button>
+          </div>
+          <button class="add" type="button" data-cart>У кошик</button>
+        </div>
+      </article>
+      <article class="product" data-id="pen" data-price="39">
+        <img src="img/pen.jpg" alt="Чорна ручка">
+        <div class="product-info">
+          <h3>Чорна ручка</h3>
+          <p class="price">39 грн</p>
+          <div class="counter-wrapper">
+            <button type="button" data-action="minus" aria-label="Зменшити кількість: Чорна ручка">−</button>
+            <span data-counter aria-live="polite">1</span>
+            <button type="button" data-action="plus" aria-label="Збільшити кількість: Чорна ручка">+</button>
+          </div>
+          <button class="add" type="button" data-cart>У кошик</button>
+        </div>
+      </article>
+      <article class="product" data-id="pencils" data-price="125">
+        <img src="img/pencils.jpg" alt="Кольорові олівці">
+        <div class="product-info">
+          <h3>Кольорові олівці</h3>
+          <p class="price">125 грн</p>
+          <div class="counter-wrapper">
+            <button type="button" data-action="minus" aria-label="Зменшити кількість: Кольорові олівці">−</button>
+            <span data-counter aria-live="polite">1</span>
+            <button type="button" data-action="plus" aria-label="Збільшити кількість: Кольорові олівці">+</button>
+          </div>
+          <button class="add" type="button" data-cart>У кошик</button>
+        </div>
+      </article>
+      </div>
+    </section>
+    <aside class="basket" aria-labelledby="basket-title">
+      <h2 id="basket-title">Кошик</h2>
+      <p class="basket-empty">Кошик порожній.</p>
+      <div class="cart-list" aria-live="polite"></div>
+    </aside>
+  </main>
+</body>
+</html>
+
